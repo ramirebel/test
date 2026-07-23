@@ -1,2 +1,6 @@
 Ceci est la ligne originale.
+
 Ceci est la version de main.
+
+Ceci est la version de la branche A.
+
