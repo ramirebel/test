@@ -4,3 +4,4 @@ Ceci est la version de main.
 
 Ceci est la version de la branche A.
 
+Ceci est la troisième ligne du fichier.
